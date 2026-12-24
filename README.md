@@ -2,7 +2,7 @@
 
 Trò chơi Giáng sinh nhỏ chạy trên trình duyệt: một cây thông 3D phủ tuyết, một đoàn tàu đồ chơi và mấy con mèo hay phá.
 
-**Chơi ngay:** https://trongphuccc.github.io/cay-thong-meo/
+**Chơi ngay:** https://trongphuccc.github.io/merry-christmas/
 
 ![Cây thông phủ tuyết dưới cực quang, mèo đội mũ Noel đang trèo cây](preview.png)
 
