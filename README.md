@@ -6,7 +6,7 @@ Trò chơi Giáng sinh nhỏ chạy trên trình duyệt: một cây thông 3D p
 
 [![Mèo đội mũ Noel trèo cây thông phủ tuyết, làm rơi quả châu rồi bị đuổi](demo.webp)](https://trongphuccc.github.io/merry-christmas/)
 
-[Xem video HD](https://trongphuccc.github.io/merry-christmas/demo.mp4)
+[Xem video 1440p, 60 fps](https://trongphuccc.github.io/merry-christmas/demo.mp4)
 
 ## Cách chơi
 
